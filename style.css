@@ -1,0 +1,449 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    overflow-x: hidden;
+    /* Щоб не було горизонтальної прокрутки */
+}
+
+/* Шапка сайту */
+.header {
+    width: 100%;
+    background-color: #E5D9F2;
+    height: 84.38px;
+    display: flex;
+    align-items: center;
+}
+
+.container {
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 118px;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 78px;
+}
+
+.main-nav a {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 800;
+    font-size: 23px;
+    text-decoration: none;
+    color: #1A237E;
+}
+
+
+/* FRAME 1*/
+
+
+
+#frame1 {
+    overflow: hidden;
+}
+
+.hero-flex {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    max-width: 1440px;
+    margin: 60px auto 0;
+    padding: 0 118px;
+    position: relative;
+    min-height: 600px;
+}
+
+.text-group {
+    flex: 0 0 420px;
+    z-index: 20;
+}
+
+.main-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 97px;
+    line-height: 0.9;
+    font-weight: 800;
+    color: #142257;
+    margin-bottom: 30px;
+    margin-top: 60px;
+}
+
+.badge-img {
+    width: 322px;
+    display: block;
+    /* Додай це, щоб картинка правильно рахувала відступи */
+    margin-top: 30px;
+    /* Якщо треба відсунути її від імені Veronika */
+}
+
+.stats-row {
+    display: flex;
+    gap: 40px;
+    margin-top: 30px;
+    align-items: flex-start;
+    border-left: none;
+}
+
+.stat-item {
+    position: relative;
+    padding-right: 40px;
+}
+
+.stat-item:first-child::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 1.5px;
+    background-color: #D0D0D0;
+}
+
+.stat-item h3 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    color: #142257;
+}
+
+.stat-item p {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #717171;
+    font-size: 16px;
+}
+
+.bg-collage {
+    position: absolute;
+    z-index: 5;
+        /* Щоб картинка була під текстом "Привіт" */
+    right: -118px;
+        /* Щоб вона виходила за край контейнера, як у Figma */
+    top: -145px;
+}
+
+.bg-collage img {
+    width: 935px;
+    /* Постав тут ширину всієї твоєї групи з Figma */
+    display: block;
+}
+
+.hero-description-overlay {
+    position: absolute;
+    z-index: 10;
+    font-family: 'inter';
+    font-weight: 500;
+    width: 242.19px;
+    font-size: 19.53px;
+    line-height: 39.1px;
+    text-align: justify;
+    margin-left: 645px;
+    margin-top: 60px;
+    transform: rotate(6deg);
+}
+
+
+/*FRAME 2*/
+
+#frame2{
+    background-color: #F7F8FB;
+}
+
+.top_el_2{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 38.31px;
+    padding-top: 39.84px;
+    padding-left: 118px;
+    padding-right: 144.62px;
+    font-family: 'Poppins';
+    color: #475872;
+}
+
+.top_el_2_Ver{
+    font-weight: 600;
+}
+
+.farme2 h3{
+    width: 1000px;
+}
+
+.photo_f2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 118px;
+}
+
+.photo_f2 img{
+    width:696.88px;
+    height: auto;
+}
+
+.photo_f2 h1{
+    font-family: 'Poppins';
+    font-weight: bold;
+    font-size: 96.87px;
+    background: linear-gradient(to right, #0088FF, #7AC943);
+    -webkit-background-clip: text;
+    background-clip: text;
+    /* обов'язково для Chrome/Safari */
+    color: transparent;
+    /* робимо літери "дірками" у фоні */
+    display: inline-block;
+    margin-top: -30px;
+}
+
+.main-title {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 97px;
+    line-height: 0.9;
+    font-weight: 800;
+    color: #142257;
+    margin-bottom: 30px;
+}
+
+#frame2 h2{
+    font-family:'Poppins';
+    font-weight: 600;
+    font-size: 43.75px;
+    padding-left: 118px;
+    margin-top: -190px;
+}
+
+.blue_word_2{
+    color: #0891FF;
+}
+
+.bottom_text_2 {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 118px;
+    margin-right: 118px;
+    margin-top: 95px;
+    font-family: 'Poppins';
+    color: #51586D;
+    padding-bottom: 45.34px;
+}
+
+.bottom_text_2_web{
+    font-weight: 600;
+}
+
+#frame2 h3{
+    font-size: 97px;
+    padding-left: 118px;
+    margin-bottom: -172px;
+    position: relative;
+    z-index: 2;
+    pointer-events: none;
+    /*margin-top: 95.03px;*/
+}
+
+
+
+/*FRAME 3*/
+
+#frame3 {
+    display: flex;
+    justify-content: space-between;
+    /* Розштовхує блоки по краях */
+    align-items: center;
+    background-color: #F7F8FB;
+    padding-right: 118px;
+}
+
+.img_1_3{
+    width: 55%;
+}
+
+.img_1_3 img{
+    width: 100%;
+    display: block;
+}
+
+.text_content_3 {
+    width: 45%;
+    max-width: 500px;
+    /* Текст займає іншу половину */
+}
+
+.allow {
+    margin-bottom: 78px;
+}
+
+.allow h4{
+    font-family: 'inter';
+    font-size: 31.25px;
+    color: #2D344A;
+    margin-bottom: 31.25px;
+}
+
+.allow ul{
+    display: flex;
+    flex-direction: column;
+    gap: 31.25px;
+    font-family: 'inter';
+    font-size: 18.75px;
+    color: #2D344A;
+    padding-right: 126.56px;
+    margin-bottom: 78.13px;
+    line-height: 31.2px;
+}
+
+.allow_giv_3{
+    color: #7E8496;
+}
+
+.restr h4{
+    font-family: 'inter';
+    font-size: 31.25px;
+    color: #F10D36;
+    margin-bottom: 31.25px;
+}
+
+.restr ul{
+    display: flex;
+    flex-direction: column;
+    gap: 31.25px;
+    font-family: 'inter';
+    font-size: 18.75px;
+    color: #2D344A;
+    padding-right: 126.56px;
+    line-height: 31.2px;
+}
+
+.text_content_3 ul {
+    list-style: none;
+    /* Прибирає чорні кружечки */
+    padding: 0;
+    margin: 0;
+}
+
+.text_content_3 li{
+    position: relative;
+    padding-left: 35px;
+}
+
+.allow ul, .restr ul {
+    padding-right: 0;
+    /* Прибираємо жорсткий паддінг, ширину контролює max-width вище */
+}
+
+.text_content_3 li::before {
+    content: "";
+    /* Обов'язково для роботи псевдоелемента */
+    position: absolute;
+    left: 0;
+    top: 4px;
+    /* Підганяємо висоту іконки під перший рядок тексту */
+    width: 20px;
+    /* Розмір іконки */
+    height: 20px;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.allow li::before {
+    background-image: url('galochka_3.png');
+    background-size: 140%;
+    background-position: center;
+}
+
+.restr li::before {
+    background-image: url('khrestyk_3.png');
+    background-size: contain;
+    background-position: center;
+}
+
+
+
+/*FRAME 4*/
+
+#frame5{
+    background-color: #172C6B;
+}
+
+#frame5 h1{
+    padding-top:200px;
+    margin-bottom: 85px;
+    padding-left: 126.56px;
+    font-family: 'Poppins';
+    font-size: 81.25px;
+    color: #FFFFFF;
+}
+
+.web_5{
+    color: #74EEFF;
+}
+
+#frame5 img{
+    display: block;
+}
+
+/*FRAME */
+
+#frame6{
+    position: relative;
+    background-color: #172C6B;
+    padding-left: 118px;
+}
+
+.rozm_6{
+    display: flex;
+    justify-content: space-between;
+    padding-right: 126.56px;
+    padding-top: 79.69px;
+    /*align-items: center;*/
+    font-family: 'Poppins';
+    color: #fff;
+    font-size: 40.25px;
+    line-height: 103.1px;
+    position: relative;
+    z-index: 1;
+}
+
+.instg_6{
+    color: #74EEFF;
+    height: 0;
+}
+
+.rozm_6 h1{
+    margin-top: 30px;
+}
+
+.inst_6 {
+    position: absolute;
+    top: 450px;
+    /* Регулюй це число, щоб посилання стало саме там, де треба */
+    left: 118px;
+    z-index: 20;
+}
+
+
+.inst_6 a {
+    
+    display: inline-block;
+    /* Потрібно для роботи трансформації */
+    text-decoration: none;
+    color: #fff;
+    font-family: 'Poppins';
+    font-size: 67.6px;
+    text-decoration: underline;
+    position: relative;
+    z-index: 5;
+}
+
+
+
